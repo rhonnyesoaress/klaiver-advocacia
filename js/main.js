@@ -20,7 +20,7 @@ const SITE = {
   whatsappExibicao: "(83) 99809-3166",
 
   // E-mail de contato. Vira um link que abre o programa de e-mail.
-  email: "rhayron10@gmail.com",
+  email: "rklaiver.adv@gmail.com",
 
   // Número da inscrição na OAB. Aparece no início do site e no rodapé.
   oab: "OAB/PB 34.764",

@@ -28,7 +28,7 @@
 6. **Dados de contato:** todos ficam num único objeto de configuração no topo do JS (`const SITE = {...}`).
    - **Já informados pelo usuário (são REAIS, use exatamente assim):**
      - WhatsApp: `5583998093166`, exibido como `(83) 99809-3166`
-     - e-mail: `rhayron10@gmail.com`
+     - e-mail: `rklaiver.adv@gmail.com`
      - horário: `Segunda a sexta, das 8h às 17h`
      - atendimento: **presencial e online**
      - OAB: `OAB/PB 34.764`

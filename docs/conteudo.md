@@ -7,7 +7,7 @@
 > - Linhas que começam com `> Nota:` são **instruções internas**. Não vão para o site.
 > - `[CONFIRMAR: ...]` = dado que falta. **Não publicar** a frase com marcador; use a versão sem ela até o Maestro confirmar.
 > - Dados de contato vêm do objeto `SITE` no topo do `js/main.js` (briefing, decisão 6). Aqui eles aparecem como `{SITE.oab}`, `{SITE.whatsapp}`, `{SITE.email}`, `{SITE.endereco}`, `{SITE.cidade}`, `{SITE.horario}`.
->   Valores reais (briefing, decisão 6): `OAB/PB 34.764`, `5583998093166` / `(83) 99809-3166`, `rhayron10@gmail.com`, `João Pessoa – PB`, `Segunda a sexta, das 8h às 17h`, `Presencial e online`. Falta só o endereço: `[ENDEREÇO]` (linha escondida no site enquanto estiver vazio).
+>   Valores reais (briefing, decisão 6): `OAB/PB 34.764`, `5583998093166` / `(83) 99809-3166`, `rklaiver.adv@gmail.com`, `João Pessoa – PB`, `Segunda a sexta, das 8h às 17h`, `Presencial e online`. Falta só o endereço: `[ENDEREÇO]` (linha escondida no site enquanto estiver vazio).
 
 ---
 
