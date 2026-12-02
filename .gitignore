@@ -10,3 +10,6 @@ sugestoes/
 # Cópias geradas para publicação manual (o site oficial agora sai da raiz pelo GitHub)
 publicar/
 publicar-v2/
+
+.vercel
+.env*
