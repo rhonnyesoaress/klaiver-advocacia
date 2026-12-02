@@ -1,0 +1,10 @@
+# Tudo isto fica no GitHub, mas NÃO vai para o site no ar
+docs/
+qa/
+sugestoes/
+publicar/
+publicar-v2/
+.maestri/
+*.md
+assets/logo-original.png
+assets/foto-original.png

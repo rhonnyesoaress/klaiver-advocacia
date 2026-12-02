@@ -1,0 +1,12 @@
+# Arquivos internos e temporários (não vão para o GitHub)
+.maestri/
+qa/tmp/
+qa/*.png
+qa/*-saida.json
+sugestoes/
+.vercel/
+.env*
+
+# Cópias geradas para publicação manual (o site oficial agora sai da raiz pelo GitHub)
+publicar/
+publicar-v2/
