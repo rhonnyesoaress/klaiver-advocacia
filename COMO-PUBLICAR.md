@@ -6,7 +6,9 @@ As outras pastas do projeto (`docs/`, `qa/`, `.maestri/`) são material interno 
 
 ## Publicado
 - **No ar em:** https://klaiver-advocacia.vercel.app (Vercel, projeto `klaiver-advocacia`, publicado em 02/12/2026).
-- **Para republicar** depois de uma mudança: rode `npx vercel@latest deploy ./publicar --prod --yes --project klaiver-advocacia` na pasta do projeto, ou peça ao Claude.
+- **Código no GitHub:** https://github.com/rhonnyesoaress/klaiver-advocacia (público). A Vercel está ligada ao repositório: **cada envio (push) para a branch `main` publica o site sozinho**. Para atualizar, edite os arquivos da raiz (`index.html`, `css/`, `js/`, `assets/`), faça o commit e o push, ou peça ao Claude.
+- O `.vercelignore` impede que `docs/`, `qa/` e os arquivos `.md` sejam publicados. Eles ficam só no GitHub.
+- **Endereço de teste** (comparações): https://klaiver-advocacia-v2.vercel.app. É publicado à mão a partir da pasta local `publicar-v2/` (que não vai para o GitHub), com `npx vercel@latest deploy ./publicar-v2 --prod --yes --project klaiver-advocacia-v2`.
 - **Atenção:** o plano gratuito da Vercel (Hobby) é para uso pessoal e não comercial. Para um escritório, a regra da Vercel pede o plano Pro.
 - O `og:image`, o `canonical`, o `og:url` e o `SITE.url` já apontam para o endereço da Vercel. Se mudar para domínio próprio, troque os quatro.
 
