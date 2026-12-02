@@ -128,6 +128,16 @@ const SITE = {
     else el.hidden = true;
   });
 
+  /* Google Maps: <a data-maps> abre o endereço do escritório */
+  var linkMapa = SITE.endereco
+    ? "https://www.google.com/maps/search/?api=1&query=" +
+      encodeURIComponent([SITE.endereco.replace(/ – /g, " - "), SITE.cidade.replace(/ – /g, " - "), SITE.cep].filter(Boolean).join(", "))
+    : "";
+  document.querySelectorAll("[data-maps]").forEach(function (el) {
+    if (linkMapa) el.href = linkMapa;
+    else el.hidden = true;
+  });
+
   /* Ano do rodapé */
   document.querySelectorAll("[data-ano]").forEach(function (el) {
     el.textContent = new Date().getFullYear();
@@ -151,6 +161,7 @@ const SITE = {
     if (SITE.whatsapp) ld.telephone = "+" + SITE.whatsapp;
     if (SITE.email) ld.email = SITE.email;
     if (SITE.instagram) ld.sameAs = [SITE.instagram];
+    if (linkMapa) ld.hasMap = linkMapa;
     if (SITE.url) {
       ld.url = SITE.url + "/";
       ld.image = SITE.url + "/assets/og-image.jpg";

@@ -392,6 +392,9 @@ section[id] { scroll-margin-top: var(--header-h); }
 }
 .canais dd { font-size: 1.125rem; overflow-wrap: anywhere; }
 .canais dd[data-site="enderecoCompleto"] { white-space: pre-line; overflow-wrap: normal; }
+.canais .canais__mapa { margin-top: 10px; font-size: 1rem; }
+.canais .canais__mapa .link-seta { color: var(--fg); padding-block: 6px; }
+.canais .canais__mapa .link-seta:hover { color: var(--ouro-claro); }
 .canais a { text-decoration: none; border-bottom: 1px solid var(--ouro-escuro); }
 .canais a:hover { color: var(--ouro-claro); }
 
